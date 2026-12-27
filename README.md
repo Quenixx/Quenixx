@@ -13,16 +13,19 @@
 <!-- Profile Views on its own centered line -->
 <img src="https://komarev.com/ghpvc/?username=Quenixx&color=70a5fd&style=flat-square" alt="Profile Views" />
 
+![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
+
 </div>
 
----
+<details>
+  <summary><b>Click for lore</b></summary>
+  <br />
+  - Mainly building and experimenting with Windows desktop apps.<br />
+  - Always trying new tools, UIs, and random side projects.<br />
+  - Fun fact: if it compiles on the first try, something is definitely wrong.
+</details>
 
-### About Me
-- Building different kind of Windows applications
-- Currently learning Windows applications
-- Ask me about nothing kekw
-
----
+[![Discord Presence](https://lanyard.cnrad.dev/api/YOUR_DISCORD_ID?theme=dark&bg=1a1b27&idleMessage=Probably%20building%20something)](https://discord.com/users/YOUR_DISCORD_ID)
 
 <div align="center">
 
@@ -39,3 +42,5 @@
 <a href="https://git.io/streak-stats"><img width="495" src="https://streak-stats.demolab.com/?user=Quenixx&theme=tokyonight&hide_border=true" alt="GitHub Streak" /></a>
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:70a5fd&height=120&section=footer" width="100%" />
