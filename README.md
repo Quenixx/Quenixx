@@ -39,3 +39,11 @@
 <a href="https://git.io/streak-stats"><img width="495" src="https://streak-stats.demolab.com/?user=Quenixx&theme=tokyonight&hide_border=true" alt="GitHub Streak" /></a>
 
 </div>
+
+
+<table align="center">
+  <tr>
+    <td valign="middle"><img src="https://github-stats-extended.vercel.app/api?username=Quenixx&show_icons=true&theme=tokyonight&hide_border=true" alt="VOID's GitHub Stats" /></td>
+    <td valign="middle"><img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Quenixx&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" /></td>
+  </tr>
+</table>
