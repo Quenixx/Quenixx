@@ -15,11 +15,6 @@
 
 <br /><br />
 
-<!-- Quote (matched width to Stats & Streak) -->
-<img width="495" src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Quote" />
-
-<br /><br />
-
 <!-- Lore dropdown -->
 <details>
   <summary><b>Click for lore</b></summary>
