@@ -34,7 +34,7 @@
 <br />
 
 <!-- Discord Presence (matched Tokyo Night background) -->
-<a href="https://discord.com/users/1073331094025420851"><img src="https://lanyard.cnrad.dev/api/1073331094025420851?theme=dark&bg=1a1b27&borderRadius=6px&showDisplayName=true&idleMessage=Probably%20building%20something" alt="Discord Presence" /></a>
+<a href="https://discord.com/users/1073331094025420851"><img src="https://lanyard.cnrad.dev/api/1073331094025420851?theme=dark&bg=1a1b27&hideActivity=whenNotUsed&borderRadius=6px&showDisplayName=true&idleMessage=Probably%20building%20something" alt="Discord Presence" /></a>
 
 </div>
 
