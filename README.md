@@ -25,7 +25,7 @@
   - Fun fact: if it compiles on the first try, something is definitely wrong.
 </details>
 
-[![Discord Presence](https://lanyard.cnrad.dev/api/YOUR_DISCORD_ID?theme=dark&bg=1a1b27&idleMessage=Probably%20building%20something)](https://discord.com/users/YOUR_DISCORD_ID)
+[![Discord Presence](https://lanyard.cnrad.dev/api/1073331094025420851?theme=dark&showDisplayName=true)](https://discord.com/users/1073331094025420851)
 
 <div align="center">
 
