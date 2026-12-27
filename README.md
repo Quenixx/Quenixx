@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:70a5fd&height=180&section=header&text=Hey,%20I'm%20Quenixx&fontSize=55&fontColor=ffffff&fontAlignY=38&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:70a5fd&height=180&section=header&text=Hey,%20I'm%20VOID&fontSize=55&fontColor=ffffff&fontAlignY=38&animation=fadeIn" width="100%" />
 
 <br />
 
