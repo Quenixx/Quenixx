@@ -16,9 +16,9 @@
 ---
 
 ### About Me
-- Building ... *(fill in what you're working on)*
-- Currently learning ... *(optional)*
-- Ask me about ... *(optional)*
+- Building different kind of Windows applications
+- Currently learning Windows applications
+- Ask me about nothing kekw
 
 ---
 
